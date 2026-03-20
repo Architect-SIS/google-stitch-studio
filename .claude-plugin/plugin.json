@@ -1,0 +1,12 @@
+{
+  "name": "google-stitch-studio",
+  "version": "0.1.0",
+  "description": "E2E AI design-to-deployment pipeline powered by Google Stitch and Firebase. Generate UI screens from text, prototype interactively, extract HTML code, and deploy — all without leaving Claude.",
+  "author": {
+    "name": "Kevin Fain",
+    "email": "kfain@turnupyourlife.com"
+  },
+  "keywords": ["google", "stitch", "ui-design", "firebase", "prototype", "deploy", "design-pipeline", "mcp"],
+  "homepage": "https://stitch.withgoogle.com",
+  "license": "MIT"
+}
